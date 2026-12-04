@@ -98,4 +98,5 @@ Cooldown di proyek ini hanya berlaku dalam satu proses bot. Ini bukan sistem kuo
 
 ## Lisensi
 
-Tambahkan berkas lisensi sebelum menerbitkan repo publik. Lisensi menentukan bagaimana orang lain boleh menggunakan, mengubah, dan membagikan kode ini.
+MIT License
+[`LICENSE`](./LICENSE)
