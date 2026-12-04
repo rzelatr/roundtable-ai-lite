@@ -1,0 +1,21 @@
+{
+  "name": "simple-discord-ai-chatbot",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A minimal, customizable Discord AI chatbot powered by Gemini.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "commands": "node src/register-commands.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/genai": "^2.30.0",
+    "better-sqlite3": "^13.0.3",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  }
+}
