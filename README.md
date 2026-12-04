@@ -2,6 +2,8 @@
 
 Bot Discord sederhana yang menjawab pesan ketika di-mention. Bot ini memakai Gemini dan bisa dikustom untuk setiap server.
 
+> **Peringatan:** Dengan konfigurasi saat ini, bot tidak dapat memperoleh informasi terbaru setelah 2025. Untuk menambahkan kemampuan tersebut, gunakan Retrieval-Augmented Generation (RAG) bisa menggunakan Tavily API sebagai third-party atau fitur grounding Gemini yang tersedia pada model berbayar.
+
 ## Teknologi yang dibutuhkan
 
 - Node.js 22 atau lebih baru.
